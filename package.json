@@ -1,0 +1,19 @@
+{
+  "name": "monadcli",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "dotenv": "^16.5.0",
+    "ethers": "^6.13.5",
+    "inquirer": "^12.5.2",
+    "ora": "^8.2.0"
+  }
+}
